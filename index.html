@@ -3,12 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Brokoby — Rafsan Now Works at ScalePledge</title>
-<meta name="description" content="Brokoby is no longer active. I'm Rafsan, the person behind it — I now do creator sponsorship work through ScalePledge, a creator marketing agency for tech brands. Reach out if you're a creator or a brand." />
+<title>Brokoby — Cold Email Lead Generation for Online Service Businesses</title>
+<meta name="description" content="Brokoby fills your calendar with qualified sales calls via done-for-you cold email outreach. We work with freelancers and online service businesses — web designers, dev agencies, SaaS teams, and more." />
+<meta name="keywords" content="cold email agency, B2B lead generation, appointment setting, outbound email, sales calls, freelancer lead gen, online service businesses" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Brokoby — Rafsan Now Works at ScalePledge" />
-<meta property="og:description" content="Brokoby isn't active anymore. The same work continues with me at ScalePledge." />
+<meta property="og:title" content="Brokoby — Cold Email That Books Sales Calls" />
+<meta property="og:description" content="Done-for-you cold email outreach for online service businesses. We handle everything. You take the calls." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://brokoby.com" />
 
@@ -16,15 +17,13 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Rafsan",
-  "email": "rafsan.m@scalepledge.net",
+  "@type": "ProfessionalService",
+  "name": "Brokoby",
+  "description": "Done-for-you cold email lead generation and appointment setting for online service businesses.",
   "url": "https://brokoby.com",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "ScalePledge",
-    "url": "https://scalepledge.com/"
-  }
+  "email": "rafsan@brokoby.com",
+  "serviceType": "Cold Email Lead Generation Agency",
+  "areaServed": "Worldwide"
 }
 </script>
 
@@ -37,368 +36,596 @@
 <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
 
 <!-- Tailwind CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <script>
   tailwind.config = {
     theme: {
       extend: {
         colors: {
-          ivory:    '#FFFFF0',
-          ink:      '#191919',
-          yolk:     '#F6C324',
-          paper:    '#FFFFFF',
+          ivory: '#FFFFF0',
+          ink: '#191919',
+          yolk: '#F6C324',
+          paper: '#FFFFFF',
           yolksoft: '#FCEFC2',
-          inksoft:  'rgba(25,25,25,0.62)',
+          inksoft: 'rgba(25,25,25,0.62)',
         },
         fontFamily: {
           display: ['Montserrat', 'ui-sans-serif', 'sans-serif'],
-          body:    ['Karla',      'ui-sans-serif', 'sans-serif'],
+          body: ['Karla', 'ui-sans-serif', 'sans-serif'],
         },
       },
     },
   };
 </script>
 
-<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="style.css" />
 </head>
 
 <body class="font-body text-ink antialiased">
 <a href="#main" class="skip-link">Skip to content</a>
 
-<!-- =====================================================
+<!-- =========================================================
      HEADER
-===================================================== -->
+========================================================= -->
 <header id="site-header" class="sticky top-0 z-50 bg-ivory border-b-[3px] border-ink transition-shadow">
-  <div class="max-w-5xl mx-auto px-5 sm:px-8">
-    <div class="flex items-center justify-between h-[68px]">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="flex items-center justify-between h-[72px]">
 
       <a href="#top" class="flex items-center gap-2.5 shrink-0">
-        <span class="seal w-8 h-8 pop-shadow grayscale opacity-60" aria-hidden="true">
-          <span class="seal-text text-[9px]">B</span>
+        <span class="seal w-9 h-9 pop-shadow" aria-hidden="true">
+          <span class="seal-text text-[10px]">B</span>
         </span>
-        <span class="font-display font-extrabold text-lg tracking-tight">brokoby</span>
+        <span class="font-display font-extrabold text-xl tracking-tight">brokoby</span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-7 font-display font-semibold text-sm" aria-label="Primary">
-        <a href="#status" class="hover:opacity-50 transition-opacity">Where things stand</a>
-        <a href="#get-in-touch" class="hover:opacity-50 transition-opacity">Get in touch</a>
-        <a href="#how-it-works" class="hover:opacity-50 transition-opacity">How it works</a>
+      <nav class="hidden md:flex items-center gap-8 font-display font-semibold text-sm" aria-label="Primary">
+        <a href="#problem" class="hover:text-ink/60 transition-colors">The Problem</a>
+        <a href="#process" class="hover:text-ink/60 transition-colors">How It Works</a>
+        <a href="#who-we-help" class="hover:text-ink/60 transition-colors">Who We Help</a>
+        <a href="#faq" class="hover:text-ink/60 transition-colors">FAQ</a>
       </nav>
 
-      <a href="mailto:rafsan.m@scalepledge.net" class="btn-pop btn-primary hidden md:inline-flex px-5 py-2.5 text-sm">
-        Email me
+      <a href="#contact" class="btn-pop btn-primary hidden md:inline-flex px-5 py-2.5 text-sm">
+        Get in touch
       </a>
 
-      <button id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu"
-        class="md:hidden pop-border rounded-full w-10 h-10 flex items-center justify-center"
-        aria-label="Toggle menu">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+      <button id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden pop-border rounded-full w-11 h-11 flex items-center justify-center" aria-label="Toggle menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
       </button>
     </div>
 
-    <div id="mobile-menu" class="hidden md:hidden flex-col gap-1 pb-5 font-display font-semibold text-base">
-      <a href="#status"       class="py-2.5 border-b border-ink/10">Where things stand</a>
-      <a href="#get-in-touch" class="py-2.5 border-b border-ink/10">Get in touch</a>
-      <a href="#how-it-works" class="py-2.5 border-b border-ink/10">How it works</a>
-      <a href="mailto:rafsan.m@scalepledge.net" class="btn-pop btn-primary justify-center mt-4 px-5 py-3 text-sm">Email me</a>
+    <div id="mobile-menu" class="hidden md:hidden flex-col gap-1 pb-6 font-display font-semibold text-base">
+      <a href="#problem"    class="py-2.5 border-b border-ink/10">The Problem</a>
+      <a href="#process"    class="py-2.5 border-b border-ink/10">How It Works</a>
+      <a href="#who-we-help" class="py-2.5 border-b border-ink/10">Who We Help</a>
+      <a href="#faq"        class="py-2.5 border-b border-ink/10">FAQ</a>
+      <a href="#contact" class="btn-pop btn-primary justify-center mt-4 px-5 py-3 text-sm">Get in touch</a>
     </div>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- =====================================================
+  <!-- =========================================================
        HERO
-  ===================================================== -->
-  <section id="top" class="max-w-5xl mx-auto px-5 sm:px-8 pt-14 sm:pt-20 pb-16 sm:pb-20">
-    <div class="grid lg:grid-cols-[1.15fr,0.85fr] gap-12 lg:gap-10 items-center">
+  ========================================================= -->
+  <section id="top" class="relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-20 sm:pb-28">
+      <div class="grid lg:grid-cols-[1.15fr,0.85fr] gap-10 md:gap-14 items-center">
 
-      <div class="reveal">
-        <span class="tag-pill mb-6">
-          <span class="w-2 h-2 rounded-full bg-yolk border border-ink mr-2 shrink-0"></span>
-          A note from Rafsan
-        </span>
+        <!-- Copy -->
+        <div class="reveal">
+          <span class="tag-pill mb-6">
+            <span class="w-2 h-2 rounded-full bg-yolk border border-ink mr-2"></span>
+            Cold Email Lead Generation
+          </span>
 
-        <h1 class="font-display font-black text-[2.3rem] leading-[1.08] sm:text-[2.75rem] lg:text-[3rem] lg:leading-[1.08] tracking-tight">
-          I am — over at <span class="bg-yolk px-2 rounded-md">ScalePledge</span>.
-        </h1>
+          <h1 class="font-display font-black text-[2.5rem] leading-[1.05] sm:text-5xl sm:leading-[1.05] lg:text-[3.4rem] lg:leading-[1.04] tracking-tight">
+            We fill your calendar with <span class="bg-yolk px-2 rounded-md inline-block">qualified sales calls.</span> You just show up and close.
+          </h1>
 
-        <p class="mt-6 text-lg text-inksoft max-w-xl leading-relaxed">
-          I'm Rafsan — I built Brokoby to connect tech brands with YouTube creators. Brokoby itself isn't taking on new work, but I'm still doing that same job: creator sourcing, outreach, and campaign management. These days it's through
-          <a href="https://scalepledge.com/" target="_blank" rel="noopener" class="font-bold text-ink underline decoration-2 decoration-yolk underline-offset-4 hover:decoration-ink transition-colors">ScalePledge</a>,
-          a creator marketing agency for tech brands.
-        </p>
+          <p class="mt-6 text-lg text-inksoft max-w-xl">
+            Brokoby runs done-for-you cold email campaigns for freelancers and online service businesses. We build the lists, write the sequences, manage deliverability, and route positive replies straight to your inbox — ready to book.
+          </p>
 
-        <div class="mt-8 flex flex-wrap items-center gap-4">
-          <a href="mailto:rafsan.m@scalepledge.net" class="btn-pop btn-primary px-7 py-3.5 text-base">
-            Email rafsan.m@scalepledge.net
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/>
-            </svg>
-          </a>
-          <a href="https://scalepledge.com/" target="_blank" rel="noopener" class="font-display font-bold text-sm underline decoration-2 decoration-yolk underline-offset-4 hover:decoration-ink transition-colors">
-            Visit ScalePledge ↗
-          </a>
-        </div>
-      </div>
-
-      <!-- Status card -->
-      <div class="reveal" aria-hidden="true">
-        <div class="stub-edge card-pop p-7 sm:p-8">
-          <p class="text-[11px] font-display font-bold uppercase tracking-widest text-inksoft">Status</p>
-
-          <div class="mt-5 flex items-center gap-4 grayscale opacity-60">
-            <span class="seal w-12 h-12 shrink-0"><span class="seal-text text-xs">B</span></span>
-            <div>
-              <p class="font-display font-extrabold text-lg leading-none">Brokoby</p>
-              <p class="mt-1.5 text-xs font-semibold text-inksoft">No longer active</p>
-            </div>
-          </div>
-
-          <div class="my-5 pl-1">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-ink/40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M19 12l-7 7-7-7"/>
-            </svg>
-          </div>
-
-          <div class="flex items-center justify-between gap-4">
-            <div class="flex items-center gap-4">
-              <span class="w-12 h-12 shrink-0 rounded-full border-[3px] border-ink bg-ink flex items-center justify-center">
-                <span class="font-display font-black text-xs text-yolk">SP</span>
-              </span>
-              <div>
-                <p class="font-display font-extrabold text-lg leading-none">ScalePledge</p>
-                <p class="mt-1.5 text-xs font-semibold text-inksoft">Where I work now</p>
-              </div>
-            </div>
-            <a href="https://scalepledge.com/" target="_blank" rel="noopener" aria-hidden="false" aria-label="Visit ScalePledge"
-               class="shrink-0 w-9 h-9 rounded-full border-2 border-ink flex items-center justify-center hover:bg-yolk transition-colors">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9"/>
-              </svg>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="#contact" class="btn-pop btn-primary px-7 py-3.5 text-base">
+              Start getting calls
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg>
+            </a>
+            <a href="#process" class="font-display font-bold text-sm underline decoration-2 decoration-yolk underline-offset-4 hover:decoration-ink transition-colors">
+              See how it works ↓
             </a>
           </div>
 
-          <p class="mt-6 pt-5 border-t-2 border-ink/10 text-sm text-inksoft leading-relaxed">
-            Same work — creator sourcing, outreach, campaign delivery — under a new roof.
+          <p class="mt-5 text-sm font-semibold text-inksoft">
+            For online service businesses only. No local or offline clients.
           </p>
         </div>
-      </div>
 
+        <!-- Visual: inbox filling up -->
+        <div class="reveal relative h-[360px] sm:h-[400px]" aria-hidden="true">
+
+          <!-- Prospect reply card -->
+          <div class="stub-edge card-pop absolute left-0 top-4 sm:top-10 w-[220px] min-[400px]:w-[240px] p-4 sm:p-5 -rotate-6">
+            <p class="text-[11px] font-display font-bold uppercase tracking-wide text-inksoft">Positive reply</p>
+            <p class="font-display font-extrabold text-base mt-1 leading-snug">Hey, this sounds interesting — when are you free?</p>
+            <div class="mt-3 flex items-center gap-2 text-xs font-semibold text-inksoft">
+              <span class="w-2 h-2 rounded-full bg-yolk border border-ink"></span>
+              <span>SaaS web designer · LinkedIn verified</span>
+            </div>
+          </div>
+
+          <!-- Outbound sequence card -->
+          <div class="stub-edge card-pop absolute right-0 bottom-4 sm:bottom-8 w-[220px] min-[400px]:w-[240px] p-4 sm:p-5 rotate-6">
+            <p class="text-[11px] font-display font-bold uppercase tracking-wide text-inksoft">Campaign stats</p>
+            <p class="font-display font-extrabold text-lg mt-1 leading-snug">Dev agency outreach</p>
+            <div class="mt-3 space-y-1.5 text-xs font-semibold text-inksoft">
+              <p>Sent: 1,200 emails</p>
+              <p>Positive replies: 38 ✓</p>
+              <p>Calls booked: 14 ✓</p>
+            </div>
+          </div>
+
+          <!-- Brokoby seal in center -->
+          <div class="seal absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[128px] h-[128px] sm:w-[144px] sm:h-[144px] pop-shadow rotate-[-8deg] z-10">
+            <span class="seal-text text-[13px] sm:text-sm px-2">brokoby<br /><span class="text-[9px] font-semibold tracking-widest">outbound</span></span>
+          </div>
+        </div>
+
+      </div>
     </div>
   </section>
 
-  <!-- =====================================================
-       STATUS / BACKGROUND
-  ===================================================== -->
-  <section id="status" class="bg-ink text-ivory border-y-[3px] border-ink">
-    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-14 sm:py-20">
-
-      <div class="reveal max-w-2xl">
-        <span class="tag-pill !bg-yolk !border-yolk mb-4">Where things stand</span>
-        <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight leading-tight">
-          Brokoby has wound down. The work hasn't.
-        </h2>
-        <p class="mt-4 text-ivory/70 leading-relaxed">
-          Brokoby was my influencer marketing agency — connecting tech brands with YouTube creators. It's not taking on new clients or creators. I'm continuing that same work personally now, through ScalePledge, a creator marketing agency for tech brands. Here's what that still looks like in practice:
-        </p>
-      </div>
-
-      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 reveal">
-        <div class="border-2 border-ivory/20 rounded-2xl p-5">
-          <h3 class="font-display font-extrabold text-base">Creator discovery</h3>
-          <p class="mt-2 text-sm text-ivory/60 leading-relaxed">Creators chosen for audience fit, not follower count alone.</p>
-        </div>
-        <div class="border-2 border-ivory/20 rounded-2xl p-5">
-          <h3 class="font-display font-extrabold text-base">Vetting</h3>
-          <p class="mt-2 text-sm text-ivory/60 leading-relaxed">Checks for genuine engagement and brand safety before any pitch.</p>
-        </div>
-        <div class="border-2 border-ivory/20 rounded-2xl p-5">
-          <h3 class="font-display font-extrabold text-base">Outreach &amp; negotiation</h3>
-          <p class="mt-2 text-sm text-ivory/60 leading-relaxed">Direct conversations with creators on rates, format and timing.</p>
-        </div>
-        <div class="border-2 border-ivory/20 rounded-2xl p-5">
-          <h3 class="font-display font-extrabold text-base">Management &amp; reporting</h3>
-          <p class="mt-2 text-sm text-ivory/60 leading-relaxed">Campaigns managed through to delivery, with results reported back.</p>
-        </div>
-      </div>
-
+  <!-- =========================================================
+       MARQUEE TICKER
+  ========================================================= -->
+  <div class="bg-ink text-ivory py-3.5 border-y-[3px] border-ink overflow-hidden">
+    <div class="marquee-track font-display font-bold uppercase text-sm tracking-wide">
+      <span class="flex items-center shrink-0">
+        <span class="px-4">List building</span><span class="text-yolk">✦</span>
+        <span class="px-4">Email copywriting</span><span class="text-yolk">✦</span>
+        <span class="px-4">Inbox warm-up</span><span class="text-yolk">✦</span>
+        <span class="px-4">Deliverability management</span><span class="text-yolk">✦</span>
+        <span class="px-4">Positive reply routing</span><span class="text-yolk">✦</span>
+        <span class="px-4">Weekly reporting</span><span class="text-yolk">✦</span>
+        <span class="px-4">Campaign iteration</span><span class="text-yolk">✦</span>
+        <span class="px-4">Qualified calls booked</span><span class="text-yolk">✦</span>
+      </span>
+      <span class="flex items-center shrink-0" aria-hidden="true">
+        <span class="px-4">List building</span><span class="text-yolk">✦</span>
+        <span class="px-4">Email copywriting</span><span class="text-yolk">✦</span>
+        <span class="px-4">Inbox warm-up</span><span class="text-yolk">✦</span>
+        <span class="px-4">Deliverability management</span><span class="text-yolk">✦</span>
+        <span class="px-4">Positive reply routing</span><span class="text-yolk">✦</span>
+        <span class="px-4">Weekly reporting</span><span class="text-yolk">✦</span>
+        <span class="px-4">Campaign iteration</span><span class="text-yolk">✦</span>
+        <span class="px-4">Qualified calls booked</span><span class="text-yolk">✦</span>
+      </span>
     </div>
-  </section>
+  </div>
 
-  <!-- =====================================================
-       GET IN TOUCH — creators / brands
-  ===================================================== -->
-  <section id="get-in-touch" class="max-w-5xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
-
-    <div class="reveal max-w-2xl mb-10">
-      <span class="tag-pill mb-4">Get in touch</span>
+  <!-- =========================================================
+       THE PROBLEM
+  ========================================================= -->
+  <section id="problem" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+    <div class="reveal max-w-2xl mb-12">
+      <span class="tag-pill mb-5">The problem</span>
       <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight leading-tight">
-        Two ways to reach me.
+        Your next client won't just find you. You need to reach them first.
       </h2>
-      <p class="mt-4 text-inksoft leading-relaxed">
-        Email is the only way to reach me. Tell me a bit about what you're after and I'll take it from there.
+      <p class="mt-4 text-inksoft text-lg leading-relaxed">
+        Referrals slow down. Social media is noisy. Paid ads eat budget with no guarantee. Cold outbound done right is the most direct, predictable way to put yourself in front of the exact people you want to work with.
       </p>
     </div>
 
-    <div class="grid md:grid-cols-2 gap-6">
-
-      <!-- Creators -->
-      <div class="reveal card-pop p-7 flex flex-col">
-        <span class="tag-pill !bg-ink !text-ivory !border-ink w-fit">For creators</span>
-        <h3 class="font-display font-extrabold text-2xl mt-4 leading-snug">Join the roster</h3>
-        <p class="mt-3 text-inksoft leading-relaxed">
-          YouTube creators with an engaged audience can ask to be considered for upcoming brand sponsorships.
-        </p>
-        <p class="mt-5 text-xs font-display font-bold uppercase tracking-widest text-inksoft">Include in your email</p>
-        <ul class="mt-3 space-y-2 text-sm text-inksoft">
-          <li class="flex items-start gap-3"><span class="font-black text-ink">✓</span><span>Your channel link and niche</span></li>
-          <li class="flex items-start gap-3"><span class="font-black text-ink">✓</span><span>Average views on recent videos</span></li>
-          <li class="flex items-start gap-3"><span class="font-black text-ink">✓</span><span>Your media kit and rates for a 60–90 second integration</span></li>
-        </ul>
-        <a href="mailto:rafsan.m@scalepledge.net?subject=Creator%20roster%20enquiry&amp;body=Channel%20link%3A%0ANiche%3A%0AAverage%20views%3A%0AMedia%20kit%20and%20rates%3A%0A"
-           class="btn-pop btn-primary mt-7 px-6 py-3 text-sm w-fit">
-          Email me to join the roster →
-        </a>
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="reveal card-pop p-7 bg-yolksoft">
+        <div class="text-3xl mb-4">📉</div>
+        <h3 class="font-display font-extrabold text-lg leading-snug">Referrals aren't reliable</h3>
+        <p class="mt-2 text-inksoft leading-relaxed text-sm">You can't predict when the next one's coming — or if it is at all. Waiting is not a growth strategy.</p>
       </div>
-
-      <!-- Brands -->
-      <div class="reveal card-pop p-7 flex flex-col">
-        <span class="tag-pill !bg-yolk w-fit">For brands</span>
-        <h3 class="font-display font-extrabold text-2xl mt-4 leading-snug">Start a campaign</h3>
-        <p class="mt-3 text-inksoft leading-relaxed">
-          Brands looking for YouTube sponsorships can tell me what they're launching and who they want to reach.
-        </p>
-        <p class="mt-5 text-xs font-display font-bold uppercase tracking-widest text-inksoft">Include in your email</p>
-        <ul class="mt-3 space-y-2 text-sm text-inksoft">
-          <li class="flex items-start gap-3"><span class="font-black text-ink">✓</span><span>Your product and target audience</span></li>
-          <li class="flex items-start gap-3"><span class="font-black text-ink">✓</span><span>Campaign goal, such as sales, sign-ups or awareness</span></li>
-          <li class="flex items-start gap-3"><span class="font-black text-ink">✓</span><span>Rough budget and timeline</span></li>
-        </ul>
-        <a href="mailto:rafsan.m@scalepledge.net?subject=Campaign%20enquiry&amp;body=Brand%20and%20product%3A%0ATarget%20audience%3A%0ACampaign%20goal%3A%0ABudget%20and%20timeline%3A%0A"
-           class="btn-pop btn-primary mt-7 px-6 py-3 text-sm w-fit">
-          Email me to start a campaign →
-        </a>
+      <div class="reveal card-pop p-7 bg-yolksoft">
+        <div class="text-3xl mb-4">🔇</div>
+        <h3 class="font-display font-extrabold text-lg leading-snug">Outbound is harder than it looks</h3>
+        <p class="mt-2 text-inksoft leading-relaxed text-sm">Setting it up in-house takes months, costs more than expected, and rarely works first time — especially deliverability.</p>
       </div>
-
-    </div>
-  </section>
-
-  <!-- =====================================================
-       HOW IT WORKS
-  ===================================================== -->
-  <section id="how-it-works" class="bg-yolksoft border-y-[3px] border-ink">
-    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
-
-      <div class="reveal mb-12">
-        <span class="tag-pill mb-4">How it works</span>
-        <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight leading-tight max-w-xl">
-          Simple from the first email.
-        </h2>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-8">
-
-        <div class="reveal relative">
-          <div class="hidden md:block absolute top-[1.375rem] left-[calc(2.75rem+0.75rem)] right-0 h-[3px]"
-            style="background: repeating-linear-gradient(to right, #191919 0 7px, transparent 7px 16px);"
-            aria-hidden="true"></div>
-          <div class="flex flex-col items-start gap-4">
-            <div class="seal w-11 h-11 shrink-0"><span class="seal-text text-[10px]">01</span></div>
-            <div>
-              <h3 class="font-display font-extrabold text-lg">Send an email</h3>
-              <p class="mt-2 text-sm text-inksoft leading-relaxed">Share your channel details or campaign brief. A few lines is enough.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="reveal relative">
-          <div class="hidden md:block absolute top-[1.375rem] left-[calc(2.75rem+0.75rem)] right-0 h-[3px]"
-            style="background: repeating-linear-gradient(to right, #191919 0 7px, transparent 7px 16px);"
-            aria-hidden="true"></div>
-          <div class="flex flex-col items-start gap-4">
-            <div class="seal w-11 h-11 shrink-0"><span class="seal-text text-[10px]">02</span></div>
-            <div>
-              <h3 class="font-display font-extrabold text-lg">I review and match</h3>
-              <p class="mt-2 text-sm text-inksoft leading-relaxed">I assess creators for fit and engagement, and match brand briefs to creators with the right audience.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="reveal">
-          <div class="flex flex-col items-start gap-4">
-            <div class="seal w-11 h-11 shrink-0"><span class="seal-text text-[10px]">03</span></div>
-            <div>
-              <h3 class="font-display font-extrabold text-lg">I reply with next steps</h3>
-              <p class="mt-2 text-sm text-inksoft leading-relaxed">Creators hear from me about onboarding and opportunities. Brands get a plan and creator recommendations.</p>
-            </div>
-          </div>
-        </div>
-
+      <div class="reveal card-pop p-7 bg-yolksoft">
+        <div class="text-3xl mb-4">📅</div>
+        <h3 class="font-display font-extrabold text-lg leading-snug">Not enough calls are happening</h3>
+        <p class="mt-2 text-inksoft leading-relaxed text-sm">You need more conversations with the right people. Right now, you're not getting them consistently enough to grow.</p>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================
-       CONTACT BAND
-  ===================================================== -->
-  <section id="contact" class="bg-yolk border-b-[3px] border-ink">
-    <div class="max-w-3xl mx-auto px-5 sm:px-8 py-16 sm:py-20 text-center">
-      <div class="reveal">
-        <span class="tag-pill !bg-ivory mb-5">Contact</span>
+  <!-- =========================================================
+       HOW IT WORKS — PROCESS
+  ========================================================= -->
+  <section id="process" class="bg-ink text-ivory border-y-[3px] border-ink">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+
+      <div class="reveal max-w-2xl mb-16">
+        <span class="tag-pill !bg-yolk !border-yolk mb-5">How it works</span>
         <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight leading-tight">
-          Ready to talk? Email me.
+          Everything handled. You just take the calls.
         </h2>
-        <p class="mt-4 text-ink/70 leading-relaxed max-w-lg mx-auto">
-          For roster applications and campaign enquiries, write to me at the address below.
+        <p class="mt-4 text-ivory/70 text-lg leading-relaxed">
+          We know who to reach, what to say, and how to get your ideal clients to respond. Here's how we turn cold contacts into booked meetings.
         </p>
-        <a href="mailto:rafsan.m@scalepledge.net"
-           class="btn-pop bg-ivory text-ink mt-8 px-7 py-4 text-base sm:text-lg break-all sm:break-normal whitespace-normal sm:whitespace-nowrap">
-          rafsan.m@scalepledge.net
-        </a>
       </div>
+
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+
+        <!-- Steps -->
+        <ol class="space-y-10">
+
+          <li class="reveal process-step" style="--process-line-color: rgba(246,195,36,0.4)">
+            <div class="process-number">01</div>
+            <div class="pl-1">
+              <h3 class="font-display font-extrabold text-xl leading-tight text-ivory">We identify your ideal prospects</h3>
+              <p class="mt-2 text-ivory/65 leading-relaxed">We build ICP-matched prospect lists — the specific types of online businesses most likely to need your service. Verified emails, enriched data. No spray-and-pray.</p>
+            </div>
+          </li>
+
+          <li class="reveal process-step">
+            <div class="process-number">02</div>
+            <div class="pl-1">
+              <h3 class="font-display font-extrabold text-xl leading-tight text-ivory">We write sequences that actually get replies</h3>
+              <p class="mt-2 text-ivory/65 leading-relaxed">Our copy is concise, specific, and human. We write, test, and iterate every week — not a set-it-and-forget-it template blasted to thousands.</p>
+            </div>
+          </li>
+
+          <li class="reveal process-step">
+            <div class="process-number">03</div>
+            <div class="pl-1">
+              <h3 class="font-display font-extrabold text-xl leading-tight text-ivory">We handle all the technical infrastructure</h3>
+              <p class="mt-2 text-ivory/65 leading-relaxed">Domain setup, inbox warm-up, DNS records, deliverability monitoring — the unsexy stuff that makes or breaks whether your emails land in primary inboxes instead of spam.</p>
+            </div>
+          </li>
+
+          <li class="reveal process-step">
+            <div class="process-number">04</div>
+            <div class="pl-1">
+              <h3 class="font-display font-extrabold text-xl leading-tight text-ivory">Positive replies go straight to you</h3>
+              <p class="mt-2 text-ivory/65 leading-relaxed">We route interested prospects to your inbox, ready to book. You don't dig through a campaign dashboard — you just see names of people who want to talk.</p>
+            </div>
+          </li>
+
+          <li class="reveal process-step">
+            <div class="process-number">05</div>
+            <div class="pl-1">
+              <h3 class="font-display font-extrabold text-xl leading-tight text-ivory">We report and double down on what's working</h3>
+              <p class="mt-2 text-ivory/65 leading-relaxed">Weekly reporting on open rates, reply rates, and meetings generated. We identify winners, kill losers, and scale what's converting.</p>
+            </div>
+          </li>
+
+        </ol>
+
+        <!-- Right: "What you don't have to do" card -->
+        <div class="reveal flex flex-col gap-6">
+
+          <div class="card-pop p-7 bg-ivory text-ink">
+            <p class="font-display font-extrabold text-xl leading-snug">What stays off your plate</p>
+            <ul class="mt-5 space-y-3">
+              <li class="flex items-start gap-3 text-sm text-inksoft">
+                <span class="text-lg leading-none mt-0.5 text-ink font-black">✗</span>
+                <span>Figuring out why your emails land in spam</span>
+              </li>
+              <li class="flex items-start gap-3 text-sm text-inksoft">
+                <span class="text-lg leading-none mt-0.5 text-ink font-black">✗</span>
+                <span>Writing and rewriting cold email copy that doesn't get replies</span>
+              </li>
+              <li class="flex items-start gap-3 text-sm text-inksoft">
+                <span class="text-lg leading-none mt-0.5 text-ink font-black">✗</span>
+                <span>Manually building and validating prospect lists</span>
+              </li>
+              <li class="flex items-start gap-3 text-sm text-inksoft">
+                <span class="text-lg leading-none mt-0.5 text-ink font-black">✗</span>
+                <span>Chasing dead-end replies that go nowhere</span>
+              </li>
+              <li class="flex items-start gap-3 text-sm text-inksoft">
+                <span class="text-lg leading-none mt-0.5 text-ink font-black">✗</span>
+                <span>Trying to manage domain warm-up while running your actual business</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card-pop p-7 bg-yolk">
+            <p class="font-display font-extrabold text-xl">The only thing you do</p>
+            <p class="mt-3 text-inksoft text-sm leading-relaxed">Show up to calls with people who already know who you are and why you reached out. We pre-qualify the interest — your job is to close.</p>
+            <a href="#contact" class="btn-pop mt-5 px-6 py-3 text-sm bg-ink text-ivory border-ink w-fit">Get started →</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       WHO WE HELP
+  ========================================================= -->
+  <section id="who-we-help" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+    <div class="reveal max-w-2xl mb-12">
+      <span class="tag-pill mb-5">Who we help</span>
+      <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight leading-tight">
+        Built for online service businesses that sell to other businesses.
+      </h2>
+      <p class="mt-4 text-inksoft text-lg leading-relaxed">
+        If your service is delivered online and your clients are businesses or founders — cold email outbound works. We've seen it work across categories like these.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="reveal card-pop p-7">
+        <div class="seal w-14 h-14 mb-5" aria-hidden="true"><span class="seal-text text-[9px]">WEB</span></div>
+        <h3 class="font-display font-extrabold text-lg">Web designers for SaaS</h3>
+        <p class="mt-3 text-inksoft text-sm leading-relaxed">Freelancers and boutique studios building sites for software startups who need to convert visitors into trial signups.</p>
+      </div>
+
+      <div class="reveal card-pop p-7">
+        <div class="seal w-14 h-14 mb-5" aria-hidden="true"><span class="seal-text text-[9px]">DEV</span></div>
+        <h3 class="font-display font-extrabold text-lg">Dev agencies for ecom brands</h3>
+        <p class="mt-3 text-inksoft text-sm leading-relaxed">Software development companies who build custom storefronts, integrations, and automations for Shopify and DTC brands.</p>
+      </div>
+
+      <div class="reveal card-pop p-7">
+        <div class="seal w-14 h-14 mb-5" aria-hidden="true"><span class="seal-text text-[9px]">MKT</span></div>
+        <h3 class="font-display font-extrabold text-lg">Marketing service providers</h3>
+        <p class="mt-3 text-inksoft text-sm leading-relaxed">SEO agencies, copywriters, paid media freelancers, email marketers — anyone selling ongoing marketing services to online businesses.</p>
+      </div>
+
+      <div class="reveal card-pop p-7">
+        <div class="seal w-14 h-14 mb-5" aria-hidden="true"><span class="seal-text text-[9px]">OPS</span></div>
+        <h3 class="font-display font-extrabold text-lg">Ops &amp; automation consultants</h3>
+        <p class="mt-3 text-inksoft text-sm leading-relaxed">Make.com, Zapier, and AI automation freelancers helping online businesses remove bottlenecks from their internal workflows.</p>
+      </div>
+
+      <div class="reveal card-pop p-7">
+        <div class="seal w-14 h-14 mb-5" aria-hidden="true"><span class="seal-text text-[9px]">INF</span></div>
+        <h3 class="font-display font-extrabold text-lg">Influencer marketing agencies</h3>
+        <p class="mt-3 text-inksoft text-sm leading-relaxed">Agencies connecting brands with creators on YouTube, TikTok, and Instagram — selling campaign management to DTC and B2C brands.</p>
+      </div>
+
+      <div class="reveal card-pop p-7 bg-ink text-ivory">
+        <div class="seal w-14 h-14 mb-5 !bg-yolk" aria-hidden="true"><span class="seal-text text-[9px]">YOU?</span></div>
+        <h3 class="font-display font-extrabold text-lg">If your clients are online…</h3>
+        <p class="mt-3 text-ivory/70 text-sm leading-relaxed">We work with any online service provider whose clients are businesses or founders — not local, offline customers. If that's you, reach out.</p>
+        <a href="#contact" class="mt-5 inline-flex font-display font-bold text-sm text-yolk underline decoration-2 decoration-yolk underline-offset-4 hover:decoration-ivory transition-colors">Let's talk →</a>
+      </div>
+
+    </div>
+
+    <!-- Not-a-fit note -->
+    <div class="reveal mt-10 card-pop p-6 flex gap-4 items-start max-w-2xl">
+      <span class="text-2xl mt-0.5 shrink-0">⚠️</span>
+      <div>
+        <p class="font-display font-extrabold">We don't work with local or offline businesses.</p>
+        <p class="text-inksoft text-sm mt-1 leading-relaxed">Roofers, contractors, real estate agents, restaurants — that's not our lane. Cold email for local service businesses requires a completely different playbook, and we focus on what we know works: online service providers reaching online business clients.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       WHY BROKOBY
+  ========================================================= -->
+  <section class="bg-yolksoft border-y-[3px] border-ink">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+      <div class="reveal max-w-2xl mb-12">
+        <span class="tag-pill mb-5">Why brokoby</span>
+        <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight leading-tight">
+          Cold email done right is very different from cold email done fast.
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-6">
+
+        <div class="reveal card-pop p-7">
+          <div class="seal w-14 h-14 mb-5" aria-hidden="true"><span class="seal-text text-[9px]">ICP</span></div>
+          <h3 class="font-display font-extrabold text-xl">We only email people who actually fit</h3>
+          <p class="mt-3 text-inksoft leading-relaxed">Generic mass-blasting destroys domain reputation and gets you nowhere. We build tight, verified prospect lists — people who match your offer closely enough to have a real reason to reply.</p>
+        </div>
+
+        <div class="reveal card-pop p-7">
+          <div class="seal w-14 h-14 mb-5" aria-hidden="true"><span class="seal-text text-[9px]">📬</span></div>
+          <h3 class="font-display font-extrabold text-xl">Deliverability isn't optional — it's the job</h3>
+          <p class="mt-3 text-inksoft leading-relaxed">Most agencies write emails. Few manage deliverability properly. We set up dedicated sending domains, warm them up correctly, monitor inbox placement, and rotate infrastructure so your campaigns land where they're supposed to.</p>
+        </div>
+
+        <div class="reveal card-pop p-7">
+          <div class="seal w-14 h-14 mb-5" aria-hidden="true"><span class="seal-text text-[9px]">✍️</span></div>
+          <h3 class="font-display font-extrabold text-xl">Copy tested weekly, not set-and-forgotten</h3>
+          <p class="mt-3 text-inksoft leading-relaxed">We write sequences with specific angles for your audience — not a template with your name dropped in. We test variants, track reply rates by subject and body, and rewrite anything that isn't pulling.</p>
+        </div>
+
+        <div class="reveal card-pop p-7">
+          <div class="seal w-14 h-14 mb-5" aria-hidden="true"><span class="seal-text text-[9px]">🎯</span></div>
+          <h3 class="font-display font-extrabold text-xl">Qualified replies — not just open rates</h3>
+          <p class="mt-3 text-inksoft leading-relaxed">We care about one metric: calls booked with people who can buy. We filter and route replies so you're spending your time on conversations that have a real shot at becoming clients.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FAQ
+  ========================================================= -->
+  <section id="faq" class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+    <div class="reveal">
+      <span class="tag-pill mb-5">FAQ</span>
+      <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight leading-tight">
+        Questions before you reach out.
+      </h2>
+    </div>
+
+    <div class="mt-10 space-y-4">
+
+      <details class="faq-item card-pop p-6" open>
+        <summary class="flex items-center justify-between gap-4 font-display font-extrabold text-lg">
+          What kinds of businesses do you work with?
+          <span class="faq-icon shrink-0 seal w-8 h-8 !bg-ivory"><span class="seal-text text-base leading-none">+</span></span>
+        </summary>
+        <p class="mt-4 text-inksoft leading-relaxed">Online service businesses selling to other businesses or founders — web designers, dev agencies, marketing freelancers, SaaS consultants, automation specialists, influencer marketing agencies, and similar. The common thread is: your service is delivered online, and your clients are businesses, not consumers or local offline customers.</p>
+      </details>
+
+      <details class="faq-item card-pop p-6">
+        <summary class="flex items-center justify-between gap-4 font-display font-extrabold text-lg">
+          How quickly can we start seeing results?
+          <span class="faq-icon shrink-0 seal w-8 h-8 !bg-ivory"><span class="seal-text text-base leading-none">+</span></span>
+        </summary>
+        <p class="mt-4 text-inksoft leading-relaxed">The first couple of weeks typically go into infrastructure setup — domains, inboxes, warm-up, and list building. First campaigns usually go live in week two or three. Replies and booked calls start coming in from there, with iteration improving numbers over the following weeks. Cold email is not overnight — but it's also not slow once you're set up correctly.</p>
+      </details>
+
+      <details class="faq-item card-pop p-6">
+        <summary class="flex items-center justify-between gap-4 font-display font-extrabold text-lg">
+          Do I need to do anything once campaigns are running?
+          <span class="faq-icon shrink-0 seal w-8 h-8 !bg-ivory"><span class="seal-text text-base leading-none">+</span></span>
+        </summary>
+        <p class="mt-4 text-inksoft leading-relaxed">Your only job is to respond to positive replies and show up to calls. We handle list building, copywriting, sending, deliverability, and reply routing. We'll ask you to review copy before it goes live and share feedback on call quality — that's about it.</p>
+      </details>
+
+      <details class="faq-item card-pop p-6">
+        <summary class="flex items-center justify-between gap-4 font-display font-extrabold text-lg">
+          Doesn't cold email just go to spam?
+          <span class="faq-icon shrink-0 seal w-8 h-8 !bg-ivory"><span class="seal-text text-base leading-none">+</span></span>
+        </summary>
+        <p class="mt-4 text-inksoft leading-relaxed">Only when it's done badly. The main reasons cold email lands in spam are: poor domain reputation, incorrect DNS setup, over-sending from new domains, and generic copy that triggers spam filters. We've built infrastructure management into the core of what we do — it's not an afterthought. We set up dedicated sending domains, warm them properly, monitor placement, and rotate when needed.</p>
+      </details>
+
+      <details class="faq-item card-pop p-6">
+        <summary class="flex items-center justify-between gap-4 font-display font-extrabold text-lg">
+          What if cold email doesn't work for my niche?
+          <span class="faq-icon shrink-0 seal w-8 h-8 !bg-ivory"><span class="seal-text text-base leading-none">+</span></span>
+        </summary>
+        <p class="mt-4 text-inksoft leading-relaxed">If your niche is an online service provider reaching online business clients, cold email works — it's one of the highest-ROI channels for B2B when executed well. We'll be direct with you if we think your offer or market isn't suited for outbound before we start. We'd rather tell you upfront than take your money and produce nothing.</p>
+      </details>
+
+      <details class="faq-item card-pop p-6">
+        <summary class="flex items-center justify-between gap-4 font-display font-extrabold text-lg">
+          How do I get started?
+          <span class="faq-icon shrink-0 seal w-8 h-8 !bg-ivory"><span class="seal-text text-base leading-none">+</span></span>
+        </summary>
+        <p class="mt-4 text-inksoft leading-relaxed">Send us an email at <a href="mailto:rafsan@brokoby.com" class="font-bold underline decoration-2 decoration-yolk hover:decoration-ink transition-colors">rafsan@brokoby.com</a> with a short description of what you do, who you sell to, and what results you're looking for. We'll come back with questions or a proposal — no obligation, no sales call required unless you want one.</p>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONTACT — Email CTA (no cal embed)
+  ========================================================= -->
+  <section id="contact" class="bg-yolk border-y-[3px] border-ink">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+
+      <div class="reveal grid lg:grid-cols-[1fr,auto] gap-10 items-start">
+
+        <div>
+          <span class="tag-pill !bg-ivory mb-5">Get in touch</span>
+          <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight leading-tight">
+            Ready to fill your calendar?
+          </h2>
+          <p class="mt-5 text-ink/75 leading-relaxed max-w-lg">
+            Tell us what you do, who you sell to, and what results you're looking to hit. We'll get back to you with a clear plan and next steps. No pressure, no fluff.
+          </p>
+
+          <a href="mailto:rafsan@brokoby.com" class="btn-pop btn-primary mt-8 px-8 py-4 text-base w-fit">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            Email rafsan@brokoby.com
+          </a>
+
+          <p class="mt-5 text-sm font-semibold text-ink/60">
+            We reply within one business day.
+          </p>
+        </div>
+
+        <!-- Stamp seal accent -->
+        <div class="hidden lg:flex items-center justify-center" aria-hidden="true">
+          <div class="seal w-[160px] h-[160px] pop-shadow rotate-[10deg]">
+            <span class="seal-text text-[12px] px-3 leading-tight">let's<br/>work<br/><span class="text-[10px] tracking-widest font-semibold">together</span></span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- What to include note -->
+      <div class="reveal mt-12 card-pop p-6 bg-ivory max-w-2xl">
+        <p class="font-display font-extrabold text-base mb-4">What to include in your email</p>
+        <ul class="space-y-2 text-sm text-inksoft">
+          <li class="flex items-start gap-3">
+            <span class="text-yolk font-black mt-0.5">→</span>
+            <span>What service you offer and who you sell it to</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-yolk font-black mt-0.5">→</span>
+            <span>Your average deal value and how many new clients you're looking for per month</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-yolk font-black mt-0.5">→</span>
+            <span>Whether you've tried cold email before and what happened</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-yolk font-black mt-0.5">→</span>
+            <span>Your website or LinkedIn if you have one</span>
+          </li>
+        </ul>
+      </div>
+
     </div>
   </section>
 
 </main>
 
-<!-- =====================================================
+<!-- =========================================================
      FOOTER
-===================================================== -->
+========================================================= -->
 <footer class="bg-ink text-ivory">
-  <div class="max-w-5xl mx-auto px-5 sm:px-8 py-12">
-    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-8">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14">
+    <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-10">
 
-      <div>
+      <div class="max-w-xs">
         <a href="#top" class="flex items-center gap-2.5 w-fit">
-          <span class="seal w-8 h-8 grayscale opacity-60" aria-hidden="true"><span class="seal-text text-[9px]">B</span></span>
-          <span class="font-display font-extrabold text-lg">brokoby</span>
+          <span class="seal w-9 h-9" aria-hidden="true"><span class="seal-text text-[10px]">B</span></span>
+          <span class="font-display font-extrabold text-xl">brokoby</span>
         </a>
-        <p class="mt-3 text-sm text-ivory/50 max-w-xs">Brokoby is no longer active. This work continues with me at ScalePledge.</p>
-        <a href="mailto:rafsan.m@scalepledge.net" class="mt-3 inline-flex items-center gap-2 text-sm font-display font-bold text-yolk hover:text-ivory transition-colors break-all">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-          </svg>
-          rafsan.m@scalepledge.net
+        <p class="mt-3 text-sm text-ivory/60 leading-relaxed">Done-for-you cold email outreach for online service businesses. We get you on calls with the right people.</p>
+        <a href="mailto:rafsan@brokoby.com" class="mt-4 inline-flex items-center gap-2 text-sm font-display font-bold text-yolk hover:text-ivory transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          rafsan@brokoby.com
         </a>
       </div>
 
-      <nav class="flex flex-col gap-2 font-display font-semibold text-sm" aria-label="Footer">
-        <a href="#status"       class="text-ivory/70 hover:text-yolk transition-colors">Where things stand</a>
-        <a href="#get-in-touch" class="text-ivory/70 hover:text-yolk transition-colors">Get in touch</a>
-        <a href="#how-it-works" class="text-ivory/70 hover:text-yolk transition-colors">How it works</a>
-        <a href="https://scalepledge.com/" target="_blank" rel="noopener" class="text-ivory/70 hover:text-yolk transition-colors">ScalePledge ↗</a>
-      </nav>
+      <div class="flex flex-wrap gap-x-14 gap-y-8">
+        <div>
+          <p class="font-display font-extrabold text-sm uppercase tracking-widest text-ivory/40 mb-4">Navigate</p>
+          <nav class="flex flex-col gap-3 font-display font-semibold text-sm" aria-label="Footer navigation">
+            <a href="#problem"      class="text-ivory/80 hover:text-yolk transition-colors">The Problem</a>
+            <a href="#process"      class="text-ivory/80 hover:text-yolk transition-colors">How It Works</a>
+            <a href="#who-we-help"  class="text-ivory/80 hover:text-yolk transition-colors">Who We Help</a>
+            <a href="#faq"          class="text-ivory/80 hover:text-yolk transition-colors">FAQ</a>
+            <a href="#contact"      class="text-yolk">Get in touch</a>
+          </nav>
+        </div>
+
+        <div>
+          <p class="font-display font-extrabold text-sm uppercase tracking-widest text-ivory/40 mb-4">Legal</p>
+          <nav class="flex flex-col gap-3 font-display font-semibold text-sm" aria-label="Legal navigation">
+            <a href="terms.html" class="text-ivory/80 hover:text-yolk transition-colors">Terms &amp; Conditions</a>
+            <a href="terms.html#privacy" class="text-ivory/80 hover:text-yolk transition-colors">Privacy Policy</a>
+          </nav>
+        </div>
+      </div>
+
     </div>
 
-    <div class="mt-10 pt-6 border-t border-ivory/10 text-xs text-ivory/40">
-      <p>© <span id="year"></span> Rafsan. Brokoby is no longer operating as a business.</p>
+    <div class="mt-12 pt-6 border-t border-ivory/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-ivory/50">
+      <p>© <span id="year">2026</span> Brokoby. All rights reserved.</p>
     </div>
   </div>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
